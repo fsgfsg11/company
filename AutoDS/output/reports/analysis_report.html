@@ -1,0 +1,20 @@
+
+        <html>
+        <head><meta charset="utf-8"><title>智能分析报告</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; }
+            h1 { color: #2c3e50; }
+            .metric { background: #ecf0f1; padding: 10px; margin: 10px 0; border-radius: 4px; }
+        </style>
+        </head>
+        <body>
+            <h1>智能决策分析报告</h1>
+            <div class="metric"><strong>最优模型：</strong>梯度提升</div>
+            <div class="metric"><strong>交叉验证准确率：</strong>0.87</div>
+            <div class="metric"><strong>模型参数：</strong>{'ccp_alpha': 0.0, 'criterion': 'friedman_mse', 'init': None, 'learning_rate': 0.1, 'loss': 'log_loss', 'max_depth': 3, 'max_features': None, 'max_leaf_nodes': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'n_estimators': 100, 'n_iter_no_change': None, 'random_state': 42, 'subsample': 1.0, 'tol': 0.0001, 'validation_fraction': 0.1, 'verbose': 0, 'warm_start': False}</div>
+            <h2>特征重要性 (SHAP)</h2>
+            <img src="shap_summary.png" width="800">
+            <p><small>自动生成于 AutoDS 多Agent系统</small></p>
+        </body>
+        </html>
+        
